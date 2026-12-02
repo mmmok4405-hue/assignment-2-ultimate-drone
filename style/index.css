@@ -1,0 +1,508 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.clr {
+    clear: both;
+}
+
+.color {
+    color: blueviolet;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    background-color: blueviolet;
+    float: left;
+    border-radius: 5px;
+    position: relative;
+    margin: 8PX;
+}
+
+
+.helicopter {
+    width: 50%;
+    left: 10px;
+    top: 10px;
+    position: relative;
+
+
+}
+
+.title {
+    background-color: rgb(242, 240, 244);
+    position: fixed;
+    top: 0%;
+    left: 0;
+    right: 0;
+    border: 2px solid rgb(244, 221, 241);
+    padding: 10px 300px;
+}
+
+.head {
+    float: left;
+    margin-top: 8px;
+}
+
+.link {
+    float: right;
+    margin-top: 15px;
+}
+
+a {
+    padding-inline: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.img-home {
+    width: 30%;
+    padding: 20px;
+    position: relative;
+    border-radius: 20px;
+    border: 2px solid rgb(224, 218, 244);
+    float: left;
+    margin-left: 150px;
+}
+
+.body-home {
+    float: left;
+    width: 30%;
+    margin-left: 20px;
+    font-size: 20px;
+    margin-left: 40px;
+}
+
+#home {
+
+    margin-top: 300px;
+    margin-left: 200px;
+}
+
+#home a {
+    background-color: rgb(143, 96, 187);
+    border-radius: 15px;
+    color: white;
+    margin-bottom: 10px;
+
+}
+
+h3 {
+    float: left;
+    margin-right: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    float: left;
+    margin-right: 10px;
+}
+
+.save {
+    background-color: rgb(221, 185, 255);
+    color: rgb(255, 111, 111);
+    float: left;
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.shop {
+    background-color: aqua;
+    width: 20px;
+    float: left;
+    margin-left: 140px;
+}
+
+.sub {
+    background-color: aqua;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.shop {
+    background-color: aqua;
+    width: 20px;
+    float: left;
+    margin-left: 140px;
+}
+
+.sub {
+    background-color: aqua;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.shop2 {
+    background-color: white;
+    width: 20px;
+    float: left;
+    margin-left: 140px;
+}
+
+.sub2 {
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid rgba(143, 125, 125, 0.846);
+    padding: 10px;
+}
+
+#specifications {
+    background-color: rgb(242, 238, 255);
+    padding-bottom: 100px;
+}
+
+.head-spec {
+    text-align: center;
+    font-style: initial;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.head-spec p {
+    font-size: 20px;
+}
+
+.head-spec h1 {
+    display: inline;
+
+}
+
+.h1-spec {
+    color: blueviolet;
+}
+
+.body-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+}
+
+.body2-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+
+}
+
+.body3-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+
+
+}
+
+.body4-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+}
+
+.body5-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+}
+
+.body6-spec {
+    width: 25%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    float: left;
+    margin: 20px;
+}
+
+.video {
+    width: 30px;
+    padding: 5px;
+    padding-top: 5px;
+    border-radius: 4px;
+    background-color: rgb(255, 221, 254);
+}
+
+.p-vidio {
+    color: blueviolet;
+    font-size: small;
+    padding-bottom: 10px;
+}
+
+.kk-video {
+    color: blueviolet;
+    font-size: 30px;
+}
+
+.inner {
+    padding: 20px;
+}
+
+.sec {
+    margin-left: 280px;
+}
+
+.end-spec {
+    background-color: blueviolet;
+    margin-inline: 300px;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+.end-spec a {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 100px;
+}
+
+.end-spec p {
+    display: inline;
+}
+
+.body-rat {
+    margin-left: 250px;
+    border-radius: 20px;
+    border: 2px solid rgba(140, 140, 140, 0.716);
+    width: 25%;
+    position: sticky;
+    float: left;
+}
+
+.img-body2 {
+    width: 40px;
+    float: left;
+}
+
+.img-body2 img {
+    border-radius: 50%;
+}
+
+.head-body2 {
+    float: left;
+    margin-left: 20px;
+
+}
+
+.right-head {
+    float: right;
+
+}
+
+.body2-rat {
+    float: left;
+    border: 2px solid black;
+    width: 40%;
+    margin-left: 50px;
+    border-radius: 20px;
+}
+
+.inner-rat {
+    padding: 10px;
+
+}
+
+.body3-rat {
+    float: left;
+    border: 2px solid black;
+    width: 40%;
+    margin-left: 50px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.body4-rat {
+    border: 2px solid black;
+    width: 40%;
+    margin-left: 750px;
+    border-radius: 20px;
+    margin-top: 20px;
+    position: relative;
+}
+
+.end-rat {
+    float: left;
+}
+
+.end2-rat {
+    float: right;
+}
+
+.body-rat {
+    position: sticky;
+    top: 0;
+}
+
+h6 {
+    background-color: blueviolet;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.end-rev a {
+    padding: 10px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    color: white;
+}
+
+.end-rev {
+    text-align: center;
+}
+
+#RelatedProducts {
+    background-color: rgb(242, 238, 255);
+}
+
+.head-rel {
+    text-align: center;
+    font-size: large;
+    padding: 60px;
+}
+
+.set {
+    color: blueviolet;
+}
+
+.head-rel h1 {
+    display: inline;
+}
+
+.img-rel {
+    width: 100%;
+}
+
+.outter-rel {
+    width: 25%;
+    border: 2px solid rgb(132, 132, 132);
+    float: left;
+    margin-left: 350px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.inner-rel {
+    padding: 40px;
+    border-radius: 3px;
+}
+
+.outter-rel p {
+    display: inline;
+}
+
+.outter-rel a {
+    margin-left: 200px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.outter2-rel {
+    width: 25%;
+    border: 2px solid rgb(132, 132, 132);
+    float: left;
+    margin-left: 50px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.outter2-rel a {
+    margin-left: 200px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.outter2-rel p {
+    display: inline;
+}
+
+.link-rel {
+    border-radius: 20px;
+    border: 2px solid blueviolet;
+    padding: 20px;
+    margin-left: 750px;
+    color: blueviolet;
+}
+
+.fnish {
+    background-color: black;
+    color: white;
+}
+
+.img-body1 {
+    background-color: blueviolet;
+    width: 30px;
+    border-radius: 5px;
+    padding: 5px;
+    float: left;
+}
+
+.outter-fni {
+    width: 20%;
+    margin-left: 400px;
+    border: 2px solid black;
+    color: white;
+    float: left;
+}
+
+.head-h1 {
+    float: left;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.img-fec img {
+    width: 40px;
+}
+
+.img-body1 {
+    margin-top: 10px;
+}
+
+
+.end-fni a {
+    color: white;
+    display: block;
+}
+
+.end-fni {
+    margin: 50px;
+    float: left;
+}
+
+.end-img {
+    float: right;
+    width: 80px;
+    margin: 30px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
